@@ -1,0 +1,19 @@
+/* 主题配色：#F0FBF8 #C6EAE5 #9BCFD8 #D7DDF4 #627C91 */
+:root {
+  --bg: #F0FBF8;
+  --mint: #C6EAE5;
+  --teal: #9BCFD8;
+  --lavender: #D7DDF4;
+  --slate: #627C91;
+  --el-color-primary: #627C91;
+  --el-color-primary-light-3: #9BCFD8;
+  --el-color-primary-light-5: #C6EAE5;
+  --el-color-primary-light-7: #D7DDF4;
+  --el-color-primary-light-9: #F0FBF8;
+}
+html, body, #app { margin: 0; padding: 0; height: 100%; font-family: "Microsoft YaHei", sans-serif; color: var(--slate); }
+body { background: var(--bg); }
+.el-menu { --el-menu-bg-color: var(--bg); --el-menu-text-color: var(--slate); --el-menu-active-color: var(--slate); }
+.el-card { border-color: var(--mint); border-radius: 12px; }
+.el-button--primary { --el-button-bg-color: var(--slate); --el-button-border-color: var(--slate); }
+.stat-card { border-left: 4px solid var(--teal); }

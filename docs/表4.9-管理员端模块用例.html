@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>表4.9 管理员端模块用例</title>
+<style>
+  body { font-family: "宋体", SimSun, serif; background: #fff; padding: 24px; }
+  .caption { text-align: center; font-family: "黑体", SimHei, sans-serif; font-size: 10.5pt; margin: 0 0 8px; }
+  table { border-collapse: collapse; table-layout: fixed; width: 100%; margin: 0 auto; }
+  th, td {
+    border: 1px solid #000000;
+    padding: 4px;
+    background-color: #FFFFFF;
+    vertical-align: top;
+    font-size: 10.5pt;
+    line-height: 100%;
+  }
+  th { text-align: center; font-family: "黑体", SimHei, sans-serif; font-weight: normal; }
+  td { text-align: left; font-family: "宋体", SimSun, serif; }
+  .tip { color: #666; font-size: 9pt; margin-top: 12px; text-align: center; }
+</style>
+</head>
+<body>
+
+<p class="caption">表4.9 管理员端模块用例</p>
+
+<table>
+  <colgroup>
+    <col style="width:14%">
+    <col style="width:20%">
+    <col style="width:27%">
+    <col style="width:29%">
+    <col style="width:10%">
+  </colgroup>
+  <thead>
+    <tr>
+      <th>用例编号</th>
+      <th>功能</th>
+      <th>数据输入</th>
+      <th>预期结果</th>
+      <th>是否通过</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>AD001</td><td>管理员登录</td><td>admin / 正确密码</td><td>返回管理员令牌，跳转系统概览</td><td>通过</td></tr>
+    <tr><td>AD002</td><td>普通账号登录管理端</td><td>test01 / 正确密码</td><td>提示“该账号不是管理员”</td><td>通过</td></tr>
+    <tr><td>AD003</td><td>普通令牌访问管理接口</td><td>test01 的 token 请求 /api/admin/overview</td><td>code=403，提示无管理员权限</td><td>通过</td></tr>
+    <tr><td>AD004</td><td>查看系统概览</td><td>打开概览页</td><td>用户数、收支合计、趋势图与最近用户正常显示</td><td>通过</td></tr>
+    <tr><td>AD005</td><td>凭证监管</td><td>按用户与日期筛选凭证</td><td>返回对应凭证及借贷分录明细</td><td>通过</td></tr>
+    <tr><td>AD006</td><td>科目监管</td><td>查看科目列表</td><td>显示全部用户科目、余额与启用状态</td><td>通过</td></tr>
+    <tr><td>AD007</td><td>操作日志</td><td>登录、启停、改密后查看日志</td><td>记录操作人、IP、时间与内容</td><td>通过</td></tr>
+  </tbody>
+</table>
+
+<p class="tip">样式已匹配报告内测试用例表格：白底、黑色全边框、表头黑体居中、正文宋体左对齐、五号字。选中表格复制后粘贴到 WPS 即可。</p>
+
+</body>
+</html>
